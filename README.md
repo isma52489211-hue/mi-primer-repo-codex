@@ -27,7 +27,7 @@ Se explica el proceso de entender, concretar, construir/probar y evaluar.
 
 ## Menú y herramientas
 
-La web tiene seis páginas independientes: Inicio (`index.html`), Servicios (`servicios.html`), Proyectos (`proyectos.html`), Herramientas (`herramientas.html`), Sobre mí (`sobre-mi.html`) y Contacto (`contacto.html`). El menú fijo enlaza esas páginas. Las preguntas frecuentes están en Servicios y Proyectos. En móvil se abre con un botón, se cierra al seleccionar un destino, al tocar fuera o con Escape, y conserva acceso por teclado. Sin JavaScript quedan visibles todos los enlaces. La página actual se indica en el menú, también sin JavaScript. Los enlaces antiguos compartidos con fragmentos desde Inicio se redirigen a su nueva página.
+La web tiene siete páginas: Inicio (`index.html`), Servicios (`servicios.html`), Proyectos (`proyectos.html`), Herramientas (`herramientas.html`), Sobre mí (`sobre-mi.html`), Contacto (`contacto.html`) y Aviso legal (`aviso-legal.html`). El menú fijo tiene cinco opciones (Inicio, Servicios, Proyectos, Sobre mí y Contacto); Herramientas se enlaza desde el pie, Sobre mí, Servicios e Inicio. Las preguntas frecuentes están en Servicios y Proyectos. En móvil se abre con un botón, se cierra al seleccionar un destino, al tocar fuera o con Escape, y conserva acceso por teclado. Sin JavaScript quedan visibles todos los enlaces. La página actual se indica en el menú, también sin JavaScript. Los enlaces antiguos compartidos con fragmentos desde Inicio se redirigen a su nueva página.
 
 Herramientas agrupadas por IA/asistentes, automatización, webs/aplicaciones, marketing y productividad/datos. Se distingue uso habitual o práctico, uso acotado/con apoyo y formación:
 
