@@ -577,7 +577,7 @@ html:not(#_) .review-proof p:not(.tag){color:#c3bdcc;margin:0 0 8px;max-width:52
 @media(prefers-reduced-motion:no-preference){
   .hero-question .hero-words .w{animation-duration:.7s;animation-delay:calc(var(--i) * 45ms + 80ms)}
   .hero-cine:has(.hero-question) .intro{animation-duration:.6s;animation-delay:.35s}
-  .hero-cine:has(.hero-question) .hero-actions{animation-duration:.6s;animation-delay:.45s}
+  .hero-cine:has(.hero-question) .hero-actions{animation:none} /* el botón principal se ve desde el primer instante */
 }
 @media(max-width:760px){.hero-cine .hero-actions+.reply-note{margin-top:8px}}
 html:not(#_) .review-free .review-note{color:#c3bdcc;font-size:var(--fs-small);margin:16px 0 0;padding-top:14px;border-top:1px solid #ffffff14}
